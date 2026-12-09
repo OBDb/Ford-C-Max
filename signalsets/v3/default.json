@@ -94,7 +94,7 @@
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4028"}, "freq": 10, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
-    {"id": "CMAX_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge"}
+    {"id": "CMAX_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 10, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
